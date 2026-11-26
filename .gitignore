@@ -1,0 +1,14 @@
+# Secrets & local state
+auth.json
+**/auth.json
+models-store.json
+model-picker-state.json
+sessions/
+bin/
+
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -56,3 +56,42 @@ cd ~/.dotfiles && brew bundle
 - Create a [bootable USB installer for macOS](https://support.apple.com/en-us/HT201372).
 - Integrate other cloud services into your Dotfiles process (Dropbox, Google Drive, etc.).
 - Find inspiration and examples in other Dotfiles repositories at [dotfiles.github.io](https://dotfiles.github.io/).
+
+
+## Pi
+
+Configuration for the [`pi`](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) coding agent lives under [`pi/`](pi/).
+
+### What's tracked
+
+- [`pi/agent/settings.json`](pi/agent/settings.json) — default provider/model, thinking level, UI preferences, and Pi packages.
+- [`pi/agent/mcp.json`](pi/agent/mcp.json) — MCP server configuration.
+- [`pi/agent/npm/package.json`](pi/agent/npm/package.json) — pinned npm package dependencies for Pi extensions.
+
+> **Note:** Credentials (`auth.json`), session history (`sessions/`), cached model catalogs (`models-store.json`), platform binaries (`bin/`), and tool-managed extensions (such as Orca-managed files) are intentionally excluded.
+
+### Setup on a new machine
+
+1. Install the Pi CLI (requires Node.js):
+
+```sh
+npm install -g @earendil-works/pi-coding-agent
+```
+
+2. Link the Pi config and install its extension packages:
+
+**Windows (PowerShell):**
+
+```powershell
+.\pi\install.ps1
+```
+
+*(Pass `-Copy` if you prefer copying files instead of symlinking.)*
+
+**macOS / Linux:**
+
+```sh
+./pi/install.sh
+```
+
+3. Launch `pi` and authenticate your providers (`/login`).

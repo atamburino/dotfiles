@@ -1,0 +1,18 @@
+{
+  "lastChangelogVersion": "1.6.1",
+  "defaultProvider": "radius",
+  "defaultModel": "recursive/flint",
+  "defaultThinkingLevel": "medium",
+  "hideThinkingBlock": true,
+  "packages": [
+    "npm:pi-polish",
+    "npm:pi-context-bar",
+    "npm:pi-background",
+    "npm:pi-checkpoints",
+    "npm:pi-feedback",
+    "npm:pi-model-pick",
+    "npm:pi-next-prompt",
+    "npm:pi-away",
+    "npm:pi-heads-up"
+  ]
+}
